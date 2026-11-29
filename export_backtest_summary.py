@@ -62,9 +62,19 @@ def main():
                          roi=round(float(d.units.mean()), 4),
                          units=round(float(d.units.sum()), 1),
                          seasons_won=f"{int((by_season > 0).sum())} of {len(by_season)}"))
+    # QB passing-yards unders (analyze_props.py), bad-weather games, FanDuel day-before lines
+    pf = HERE / "output" / "props_pass_yds_results.csv"
+    if pf.exists():
+        p = pd.read_csv(pf)
+        p = p[p.weather == "bad"].merge(feats[["game_id", "season"]], on="game_id")
+        by_season = p.groupby("season").profit.sum()
+        rows.append(dict(strategy="QB passing-yards under", bet_day="Day before (2023-26)", bets=len(p),
+                         win_rate=round(float((p.profit > 0).mean()), 4), roi=round(float(p.profit.mean()), 4),
+                         units=round(float(p.profit.sum()), 1),
+                         seasons_won=f"{int((by_season > 0).sum())} of {len(by_season)}"))
     OUT.mkdir(parents=True, exist_ok=True)
     order = {d: i for i, d in enumerate(DAYS.values())}
-    summ = pd.DataFrame(rows).sort_values(["strategy", "bet_day"], key=lambda c: c.map(order) if c.name == "bet_day" else c)
+    summ = pd.DataFrame(rows).sort_values(["strategy", "bet_day"], key=lambda c: c.map(order).fillna(9) if c.name == "bet_day" else c)
     summ.to_csv(OUT / "backtest_summary.csv", index=False)
 
     # Cumulative units over time for the headline strategies

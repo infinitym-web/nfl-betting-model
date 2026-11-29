@@ -14,6 +14,9 @@ python3 weekly_picks.py      # this week's picks + settle finished games
 `weekly_picks.py` pulls FanDuel's and Pinnacle's current lines (2 Odds API credits) and the newest NOAA airport forecast, then picks **unders only** two ways:
 * **Model:** expected profit of 3% or more at FanDuel's price.
 * **Weather rule:** an outdoor game with wind over 15 mph or rain in the forecast.
+* **QB passing-yards unders:** in outdoor games with a forecast of wind over 15 mph, rain, snow or below freezing, the under on each starting QB's passing yards at FanDuel's live line (about 1 credit per game). The 2023–2026 test (`fetch_props.py`, `analyze_props.py`) won 58.7% of 259 props for +10.5% per unit. If a QB doesn't play, the bet is void.
+
+Options: `--dry-run` shows picks without logging; `--only qb_pass` logs just one system, for example on a Sunday when the totals were already logged earlier in the week.
 
 Each pick is logged once per game, system and bet day, with the price at that moment, in `data/picks_log.csv`. Later runs fill in the result, profit (in units, 1 unit = 1% of a $1,000 paper bankroll) and closing line value. Dashboard files are written to `output/dashboard/`; `export_backtest_summary.py` builds the backtest part.
 
