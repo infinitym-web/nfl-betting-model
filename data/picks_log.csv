@@ -12,31 +12,37 @@ logged_at,bet_day,season,week,game_id,game,kickoff,system,side,line,price,model_
 2026-11-29 16:25 UTC,Sunday,2026,12,2026_12_NO_CIN,NO @ CIN,Sun Nov 29 01:00 PM ET,qb_pass,under,277.5,-113,,1.0,"48°F, wind 16 mph, rain",,win,0.8849557522123894,,,qb_pass_yds,Joe Burrow,141.0
 2026-11-29 16:25 UTC,Sunday,2026,12,2026_12_LV_CLE,LV @ CLE,Sun Nov 29 08:20 PM ET,qb_pass,under,185.5,-113,,1.0,"50°F, wind 9 mph, rain",,win,0.8849557522123894,,,qb_pass_yds,Fernando Mendoza,174.0
 2026-11-29 16:25 UTC,Sunday,2026,12,2026_12_LV_CLE,LV @ CLE,Sun Nov 29 08:20 PM ET,qb_pass,under,206.5,-113,,1.0,"50°F, wind 9 mph, rain",,loss,-1.0,,,qb_pass_yds,Deshaun Watson,270.0
-2026-11-30 13:37 UTC,Monday,2026,13,2026_13_SF_NYG,SF @ NYG,Sun Dec 06 01:00 PM ET,model,under,46.5,-110,0.091,2.5,"40°F, wind 17 mph",,,,,,total,,
-2026-11-30 13:37 UTC,Monday,2026,13,2026_13_SF_NYG,SF @ NYG,Sun Dec 06 01:00 PM ET,rule,under,46.5,-110,0.091,1.0,"40°F, wind 17 mph",,,,,,total,,
-2026-11-30 13:37 UTC,Monday,2026,13,2026_13_BUF_NE,BUF @ NE,Sun Dec 06 04:25 PM ET,model,under,43.5,-114,0.136,3.0,"37°F, wind 21 mph",,,,,,total,,
-2026-11-30 13:37 UTC,Monday,2026,13,2026_13_BUF_NE,BUF @ NE,Sun Dec 06 04:25 PM ET,rule,under,43.5,-114,0.136,1.0,"37°F, wind 21 mph",,,,,,total,,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_JAX_CHI,JAX @ CHI,Sun Dec 06 01:00 PM ET,model,under,45.5,-106,0.1018,2.7,"47°F, wind 14 mph, rain",,,,,,total,,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_JAX_CHI,JAX @ CHI,Sun Dec 06 01:00 PM ET,rule,under,45.5,-106,0.1018,1.0,"47°F, wind 14 mph, rain",,,,,,total,,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_JAX_CHI,JAX @ CHI,Sun Dec 06 01:00 PM ET,qb_pass,under,234.5,-114,,1.0,"47°F, wind 14 mph, rain",,,,,,qb_pass_yds,Caleb Williams,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_JAX_CHI,JAX @ CHI,Sun Dec 06 01:00 PM ET,qb_pass,under,245.5,-114,,1.0,"47°F, wind 14 mph, rain",,,,,,qb_pass_yds,Trevor Lawrence,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_CIN_CLE,CIN @ CLE,Sun Dec 06 01:00 PM ET,model,under,42.5,-115,0.1762,3.0,"52°F, wind 16 mph, rain",,,,,,total,,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_CIN_CLE,CIN @ CLE,Sun Dec 06 01:00 PM ET,rule,under,42.5,-115,0.1762,1.0,"52°F, wind 16 mph, rain",,,,,,total,,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_CIN_CLE,CIN @ CLE,Sun Dec 06 01:00 PM ET,qb_pass,under,253.5,-114,,1.0,"52°F, wind 16 mph, rain",,,,,,qb_pass_yds,Joe Burrow,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_CIN_CLE,CIN @ CLE,Sun Dec 06 01:00 PM ET,qb_pass,under,202.5,-114,,1.0,"52°F, wind 16 mph, rain",,,,,,qb_pass_yds,Shedeur Sanders,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_WAS_TEN,WAS @ TEN,Sun Dec 06 01:00 PM ET,model,under,44.5,-112,0.1554,3.0,"66°F, wind 15 mph, rain",,,,,,total,,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_WAS_TEN,WAS @ TEN,Sun Dec 06 01:00 PM ET,rule,under,44.5,-112,0.1554,1.0,"66°F, wind 15 mph, rain",,,,,,total,,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_WAS_TEN,WAS @ TEN,Sun Dec 06 01:00 PM ET,qb_pass,under,198.5,-114,,1.0,"66°F, wind 15 mph, rain",,,,,,qb_pass_yds,Cam Ward,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_WAS_TEN,WAS @ TEN,Sun Dec 06 01:00 PM ET,qb_pass,under,210.5,-114,,1.0,"66°F, wind 15 mph, rain",,,,,,qb_pass_yds,Jayden Daniels,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_MIA_DEN,MIA @ DEN,Sun Dec 06 04:05 PM ET,model,under,36.5,-115,0.1397,3.0,"26°F, wind 19 mph, rain, snow",,,,,,total,,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_MIA_DEN,MIA @ DEN,Sun Dec 06 04:05 PM ET,rule,under,36.5,-115,0.1397,1.0,"26°F, wind 19 mph, rain, snow",,,,,,total,,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_MIA_DEN,MIA @ DEN,Sun Dec 06 04:05 PM ET,qb_pass,under,199.5,-114,,1.0,"26°F, wind 19 mph, rain, snow",,,,,,qb_pass_yds,Bo Nix,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_MIA_DEN,MIA @ DEN,Sun Dec 06 04:05 PM ET,qb_pass,under,144.5,-114,,1.0,"26°F, wind 19 mph, rain, snow",,,,,,qb_pass_yds,Kyle McCord,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_BUF_NE,BUF @ NE,Sun Dec 06 04:25 PM ET,model,under,43.5,-120,0.1005,3.0,"41°F, wind 16 mph",,,,,,total,,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_BUF_NE,BUF @ NE,Sun Dec 06 04:25 PM ET,rule,under,43.5,-120,0.1005,1.0,"41°F, wind 16 mph",,,,,,total,,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_BUF_NE,BUF @ NE,Sun Dec 06 04:25 PM ET,qb_pass,under,228.5,-114,,1.0,"41°F, wind 16 mph",,,,,,qb_pass_yds,Josh Allen,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_BUF_NE,BUF @ NE,Sun Dec 06 04:25 PM ET,qb_pass,under,164.5,-114,,1.0,"41°F, wind 16 mph",,,,,,qb_pass_yds,Tommy DeVito,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_HOU_PIT,HOU @ PIT,Sun Dec 06 08:20 PM ET,model,under,38.5,-105,0.0774,2.03,"58°F, wind 15 mph, rain",,,,,,total,,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_HOU_PIT,HOU @ PIT,Sun Dec 06 08:20 PM ET,rule,under,38.5,-105,0.0774,1.0,"58°F, wind 15 mph, rain",,,,,,total,,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_HOU_PIT,HOU @ PIT,Sun Dec 06 08:20 PM ET,qb_pass,under,165.5,-114,,1.0,"58°F, wind 15 mph, rain",,,,,,qb_pass_yds,Mason Rudolph,
-2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_HOU_PIT,HOU @ PIT,Sun Dec 06 08:20 PM ET,qb_pass,under,222.5,-114,,1.0,"58°F, wind 15 mph, rain",,,,,,qb_pass_yds,C.J. Stroud,
+2026-11-30 13:37 UTC,Monday,2026,13,2026_13_SF_NYG,SF @ NYG,Sun Dec 06 01:00 PM ET,model,under,46.5,-110,0.091,2.5,"40°F, wind 17 mph",56.0,loss,-2.5,47.5,-1.0,total,,56.0
+2026-11-30 13:37 UTC,Monday,2026,13,2026_13_SF_NYG,SF @ NYG,Sun Dec 06 01:00 PM ET,rule,under,46.5,-110,0.091,1.0,"40°F, wind 17 mph",56.0,loss,-1.0,47.5,-1.0,total,,56.0
+2026-11-30 13:37 UTC,Monday,2026,13,2026_13_BUF_NE,BUF @ NE,Sun Dec 06 04:25 PM ET,model,under,43.5,-114,0.136,3.0,"37°F, wind 21 mph",50.0,loss,-3.0,44.5,-1.0,total,,50.0
+2026-11-30 13:37 UTC,Monday,2026,13,2026_13_BUF_NE,BUF @ NE,Sun Dec 06 04:25 PM ET,rule,under,43.5,-114,0.136,1.0,"37°F, wind 21 mph",50.0,loss,-1.0,44.5,-1.0,total,,50.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_JAX_CHI,JAX @ CHI,Sun Dec 06 01:00 PM ET,model,under,45.5,-106,0.1018,2.7,"47°F, wind 14 mph, rain",36.0,win,2.547169811320755,42.5,3.0,total,,36.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_JAX_CHI,JAX @ CHI,Sun Dec 06 01:00 PM ET,rule,under,45.5,-106,0.1018,1.0,"47°F, wind 14 mph, rain",36.0,win,0.9433962264150944,42.5,3.0,total,,36.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_JAX_CHI,JAX @ CHI,Sun Dec 06 01:00 PM ET,qb_pass,under,234.5,-114,,1.0,"47°F, wind 14 mph, rain",,win,0.8771929824561404,,,qb_pass_yds,Caleb Williams,234.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_JAX_CHI,JAX @ CHI,Sun Dec 06 01:00 PM ET,qb_pass,under,245.5,-114,,1.0,"47°F, wind 14 mph, rain",,win,0.8771929824561404,,,qb_pass_yds,Trevor Lawrence,149.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_CIN_CLE,CIN @ CLE,Sun Dec 06 01:00 PM ET,model,under,42.5,-115,0.1762,3.0,"52°F, wind 16 mph, rain",37.0,win,2.6086956521739126,39.5,3.0,total,,37.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_CIN_CLE,CIN @ CLE,Sun Dec 06 01:00 PM ET,rule,under,42.5,-115,0.1762,1.0,"52°F, wind 16 mph, rain",37.0,win,0.8695652173913042,39.5,3.0,total,,37.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_CIN_CLE,CIN @ CLE,Sun Dec 06 01:00 PM ET,qb_pass,under,253.5,-114,,1.0,"52°F, wind 16 mph, rain",,loss,-1.0,,,qb_pass_yds,Joe Burrow,306.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_CIN_CLE,CIN @ CLE,Sun Dec 06 01:00 PM ET,qb_pass,under,202.5,-114,,1.0,"52°F, wind 16 mph, rain",,loss,-1.0,,,qb_pass_yds,Shedeur Sanders,209.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_WAS_TEN,WAS @ TEN,Sun Dec 06 01:00 PM ET,model,under,44.5,-112,0.1554,3.0,"66°F, wind 15 mph, rain",47.0,loss,-3.0,41.5,3.0,total,,47.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_WAS_TEN,WAS @ TEN,Sun Dec 06 01:00 PM ET,rule,under,44.5,-112,0.1554,1.0,"66°F, wind 15 mph, rain",47.0,loss,-1.0,41.5,3.0,total,,47.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_WAS_TEN,WAS @ TEN,Sun Dec 06 01:00 PM ET,qb_pass,under,198.5,-114,,1.0,"66°F, wind 15 mph, rain",,loss,-1.0,,,qb_pass_yds,Cam Ward,285.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_WAS_TEN,WAS @ TEN,Sun Dec 06 01:00 PM ET,qb_pass,under,210.5,-114,,1.0,"66°F, wind 15 mph, rain",,win,0.8771929824561404,,,qb_pass_yds,Jayden Daniels,0.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_MIA_DEN,MIA @ DEN,Sun Dec 06 04:05 PM ET,model,under,36.5,-115,0.1397,3.0,"26°F, wind 19 mph, rain, snow",51.0,loss,-3.0,37.5,-1.0,total,,51.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_MIA_DEN,MIA @ DEN,Sun Dec 06 04:05 PM ET,rule,under,36.5,-115,0.1397,1.0,"26°F, wind 19 mph, rain, snow",51.0,loss,-1.0,37.5,-1.0,total,,51.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_MIA_DEN,MIA @ DEN,Sun Dec 06 04:05 PM ET,qb_pass,under,199.5,-114,,1.0,"26°F, wind 19 mph, rain, snow",,loss,-1.0,,,qb_pass_yds,Bo Nix,258.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_MIA_DEN,MIA @ DEN,Sun Dec 06 04:05 PM ET,qb_pass,under,144.5,-114,,1.0,"26°F, wind 19 mph, rain, snow",,loss,-1.0,,,qb_pass_yds,Kyle McCord,162.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_BUF_NE,BUF @ NE,Sun Dec 06 04:25 PM ET,model,under,43.5,-120,0.1005,3.0,"41°F, wind 16 mph",50.0,loss,-3.0,44.5,-1.0,total,,50.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_BUF_NE,BUF @ NE,Sun Dec 06 04:25 PM ET,rule,under,43.5,-120,0.1005,1.0,"41°F, wind 16 mph",50.0,loss,-1.0,44.5,-1.0,total,,50.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_BUF_NE,BUF @ NE,Sun Dec 06 04:25 PM ET,qb_pass,under,228.5,-114,,1.0,"41°F, wind 16 mph",,win,0.8771929824561404,,,qb_pass_yds,Josh Allen,217.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_BUF_NE,BUF @ NE,Sun Dec 06 04:25 PM ET,qb_pass,under,164.5,-114,,1.0,"41°F, wind 16 mph",,loss,-1.0,,,qb_pass_yds,Tommy DeVito,265.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_HOU_PIT,HOU @ PIT,Sun Dec 06 08:20 PM ET,model,under,38.5,-105,0.0774,2.03,"58°F, wind 15 mph, rain",23.0,win,1.9333333333333331,36.5,2.0,total,,23.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_HOU_PIT,HOU @ PIT,Sun Dec 06 08:20 PM ET,rule,under,38.5,-105,0.0774,1.0,"58°F, wind 15 mph, rain",23.0,win,0.9523809523809523,36.5,2.0,total,,23.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_HOU_PIT,HOU @ PIT,Sun Dec 06 08:20 PM ET,qb_pass,under,165.5,-114,,1.0,"58°F, wind 15 mph, rain",,loss,-1.0,,,qb_pass_yds,Mason Rudolph,286.0
+2026-12-03 13:39 UTC,Thursday,2026,13,2026_13_HOU_PIT,HOU @ PIT,Sun Dec 06 08:20 PM ET,qb_pass,under,222.5,-114,,1.0,"58°F, wind 15 mph, rain",,loss,-1.0,,,qb_pass_yds,C.J. Stroud,238.0
+2026-12-07 13:37 UTC,Monday,2026,14,2026_14_MIN_NE,MIN @ NE,Thu Dec 10 08:15 PM ET,rule,under,39.5,-110,0.0296,1.0,"41°F, wind 12 mph, rain",,,,,,total,,
+2026-12-07 13:37 UTC,Monday,2026,14,2026_14_MIN_NE,MIN @ NE,Thu Dec 10 08:15 PM ET,qb_pass,under,180.5,-114,,1.0,"41°F, wind 12 mph, rain",,,,,,qb_pass_yds,Tommy DeVito,
+2026-12-07 13:37 UTC,Monday,2026,14,2026_14_MIN_NE,MIN @ NE,Thu Dec 10 08:15 PM ET,qb_pass,under,235.5,-114,,1.0,"41°F, wind 12 mph, rain",,,,,,qb_pass_yds,Kirk Cousins,
+2026-12-07 13:37 UTC,Monday,2026,14,2026_14_ATL_CLE,ATL @ CLE,Sun Dec 13 01:00 PM ET,rule,under,36.5,-108,-0.0157,1.0,"45°F, wind 15 mph",,,,,,total,,
+2026-12-07 13:37 UTC,Monday,2026,14,2026_14_CHI_MIA,CHI @ MIA,Sun Dec 13 01:00 PM ET,model,under,42.5,-110,0.0838,2.31,"75°F, wind 19 mph",,,,,,total,,
+2026-12-07 13:37 UTC,Monday,2026,14,2026_14_CHI_MIA,CHI @ MIA,Sun Dec 13 01:00 PM ET,rule,under,42.5,-110,0.0838,1.0,"75°F, wind 19 mph",,,,,,total,,
