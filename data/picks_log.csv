@@ -63,6 +63,10 @@ logged_at,bet_day,season,week,game_id,game,kickoff,system,side,line,price,model_
 2026-12-10 13:37 UTC,Thursday,2026,14,2026_14_NYG_SEA,NYG @ SEA,Sun Dec 13 04:25 PM ET,qb_pass,under,211.5,-114,,1.0,"47°F, wind 12 mph, rain",,win,0.8771929824561404,,,qb_pass_yds,J.J. McCarthy,166.0
 2026-12-10 13:37 UTC,Thursday,2026,14,2026_14_BUF_GB,BUF @ GB,Sun Dec 13 08:20 PM ET,qb_pass,under,256.5,-114,,1.0,"29°F, wind 14 mph",,loss,-1.0,,,qb_pass_yds,Jordan Love,282.0
 2026-12-10 13:37 UTC,Thursday,2026,14,2026_14_BUF_GB,BUF @ GB,Sun Dec 13 08:20 PM ET,qb_pass,under,222.5,-114,,1.0,"29°F, wind 14 mph",,loss,-1.0,,,qb_pass_yds,Josh Allen,256.0
-2026-12-14 13:36 UTC,Monday,2026,14,2026_14_PIT_JAX,PIT @ JAX,Mon Dec 14 08:15 PM ET,rule,under,37.5,-110,0.0064,1.0,"64°F, wind 6 mph, rain",,,,,,total,,
-2026-12-14 13:36 UTC,Monday,2026,14,2026_14_PIT_JAX,PIT @ JAX,Mon Dec 14 08:15 PM ET,qb_pass,under,228.5,-113,,1.0,"64°F, wind 6 mph, rain",,,,,,qb_pass_yds,Trevor Lawrence,
-2026-12-14 13:36 UTC,Monday,2026,14,2026_14_PIT_JAX,PIT @ JAX,Mon Dec 14 08:15 PM ET,qb_pass,under,184.5,-113,,1.0,"64°F, wind 6 mph, rain",,,,,,qb_pass_yds,Mason Rudolph,
+2026-12-14 13:36 UTC,Monday,2026,14,2026_14_PIT_JAX,PIT @ JAX,Mon Dec 14 08:15 PM ET,rule,under,37.5,-110,0.0064,1.0,"64°F, wind 6 mph, rain",36.0,win,0.9090909090909092,37.5,0.0,total,,36.0
+2026-12-14 13:36 UTC,Monday,2026,14,2026_14_PIT_JAX,PIT @ JAX,Mon Dec 14 08:15 PM ET,qb_pass,under,228.5,-113,,1.0,"64°F, wind 6 mph, rain",,win,0.8849557522123894,,,qb_pass_yds,Trevor Lawrence,175.0
+2026-12-14 13:36 UTC,Monday,2026,14,2026_14_PIT_JAX,PIT @ JAX,Mon Dec 14 08:15 PM ET,qb_pass,under,184.5,-113,,1.0,"64°F, wind 6 mph, rain",,loss,-1.0,,,qb_pass_yds,Mason Rudolph,231.0
+2026-12-17 13:36 UTC,Thursday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,model,under,37.5,-115,0.2324,3.0,"57°F, wind 29 mph",,,,,,total,,
+2026-12-17 13:36 UTC,Thursday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,rule,under,37.5,-115,0.2324,1.0,"57°F, wind 29 mph",,,,,,total,,
+2026-12-17 13:36 UTC,Thursday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,qb_pass,under,234.5,-114,,1.0,"57°F, wind 29 mph",,,,,,qb_pass_yds,Patrick Mahomes,
+2026-12-17 13:36 UTC,Thursday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,qb_pass,under,177.5,-114,,1.0,"57°F, wind 29 mph",,,,,,qb_pass_yds,Tommy DeVito,
