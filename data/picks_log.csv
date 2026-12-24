@@ -66,14 +66,14 @@ logged_at,bet_day,season,week,game_id,game,kickoff,system,side,line,price,model_
 2026-12-14 13:36 UTC,Monday,2026,14,2026_14_PIT_JAX,PIT @ JAX,Mon Dec 14 08:15 PM ET,rule,under,37.5,-110,0.0064,1.0,"64°F, wind 6 mph, rain",36.0,win,0.9090909090909092,37.5,0.0,total,,36.0
 2026-12-14 13:36 UTC,Monday,2026,14,2026_14_PIT_JAX,PIT @ JAX,Mon Dec 14 08:15 PM ET,qb_pass,under,228.5,-113,,1.0,"64°F, wind 6 mph, rain",,win,0.8849557522123894,,,qb_pass_yds,Trevor Lawrence,175.0
 2026-12-14 13:36 UTC,Monday,2026,14,2026_14_PIT_JAX,PIT @ JAX,Mon Dec 14 08:15 PM ET,qb_pass,under,184.5,-113,,1.0,"64°F, wind 6 mph, rain",,loss,-1.0,,,qb_pass_yds,Mason Rudolph,231.0
-2026-12-17 13:36 UTC,Thursday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,model,under,37.5,-115,0.2324,3.0,"57°F, wind 29 mph",,,,,,total,,
-2026-12-17 13:36 UTC,Thursday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,rule,under,37.5,-115,0.2324,1.0,"57°F, wind 29 mph",,,,,,total,,
-2026-12-17 13:36 UTC,Thursday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,qb_pass,under,234.5,-114,,1.0,"57°F, wind 29 mph",,,,,,qb_pass_yds,Patrick Mahomes,
-2026-12-17 13:36 UTC,Thursday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,qb_pass,under,177.5,-114,,1.0,"57°F, wind 29 mph",,,,,,qb_pass_yds,Tommy DeVito,
-2026-12-21 13:38 UTC,Monday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,model,under,36.5,-105,0.1374,3.0,"54°F, wind 23 mph",,,,,,total,,
-2026-12-21 13:38 UTC,Monday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,rule,under,36.5,-105,0.1374,1.0,"54°F, wind 23 mph",,,,,,total,,
-2026-12-21 13:38 UTC,Monday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,qb_pass,under,228.5,-113,,1.0,"54°F, wind 23 mph",,,,,,qb_pass_yds,Patrick Mahomes,
-2026-12-21 13:38 UTC,Monday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,qb_pass,under,159.5,-113,,1.0,"54°F, wind 23 mph",,,,,,qb_pass_yds,Tommy DeVito,
+2026-12-17 13:36 UTC,Thursday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,model,under,37.5,-115,0.2324,3.0,"57°F, wind 29 mph",43.0,loss,-3.0,36.5,1.0,total,,43.0
+2026-12-17 13:36 UTC,Thursday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,rule,under,37.5,-115,0.2324,1.0,"57°F, wind 29 mph",43.0,loss,-1.0,36.5,1.0,total,,43.0
+2026-12-17 13:36 UTC,Thursday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,qb_pass,under,234.5,-114,,1.0,"57°F, wind 29 mph",,win,0.8771929824561404,,,qb_pass_yds,Patrick Mahomes,109.0
+2026-12-17 13:36 UTC,Thursday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,qb_pass,under,177.5,-114,,1.0,"57°F, wind 29 mph",,loss,-1.0,,,qb_pass_yds,Tommy DeVito,255.0
+2026-12-21 13:38 UTC,Monday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,model,under,36.5,-105,0.1374,3.0,"54°F, wind 23 mph",43.0,loss,-3.0,36.5,0.0,total,,43.0
+2026-12-21 13:38 UTC,Monday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,rule,under,36.5,-105,0.1374,1.0,"54°F, wind 23 mph",43.0,loss,-1.0,36.5,0.0,total,,43.0
+2026-12-21 13:38 UTC,Monday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,qb_pass,under,228.5,-113,,1.0,"54°F, wind 23 mph",,win,0.8849557522123894,,,qb_pass_yds,Patrick Mahomes,109.0
+2026-12-21 13:38 UTC,Monday,2026,15,2026_15_NE_KC,NE @ KC,Mon Dec 21 08:15 PM ET,qb_pass,under,159.5,-113,,1.0,"54°F, wind 23 mph",,loss,-1.0,,,qb_pass_yds,Tommy DeVito,255.0
 2026-12-21 13:38 UTC,Monday,2026,16,2026_16_HOU_PHI,HOU @ PHI,Thu Dec 24 08:15 PM ET,model,under,37.5,-114,0.2484,3.0,"57°F, wind 23 mph, rain",,,,,,total,,
 2026-12-21 13:38 UTC,Monday,2026,16,2026_16_HOU_PHI,HOU @ PHI,Thu Dec 24 08:15 PM ET,rule,under,37.5,-114,0.2484,1.0,"57°F, wind 23 mph, rain",,,,,,total,,
 2026-12-21 13:38 UTC,Monday,2026,16,2026_16_HOU_PHI,HOU @ PHI,Thu Dec 24 08:15 PM ET,qb_pass,under,233.5,-114,,1.0,"57°F, wind 23 mph, rain",,,,,,qb_pass_yds,C.J. Stroud,
@@ -82,3 +82,11 @@ logged_at,bet_day,season,week,game_id,game,kickoff,system,side,line,price,model_
 2026-12-21 13:38 UTC,Monday,2026,16,2026_16_GB_CHI,GB @ CHI,Fri Dec 25 01:00 PM ET,rule,under,48.5,-110,0.0903,1.0,"31°F, wind 17 mph",,,,,,total,,
 2026-12-21 13:38 UTC,Monday,2026,16,2026_16_GB_CHI,GB @ CHI,Fri Dec 25 01:00 PM ET,qb_pass,under,254.5,-114,,1.0,"31°F, wind 17 mph",,,,,,qb_pass_yds,Jordan Love,
 2026-12-21 13:38 UTC,Monday,2026,16,2026_16_GB_CHI,GB @ CHI,Fri Dec 25 01:00 PM ET,qb_pass,under,233.5,-114,,1.0,"31°F, wind 17 mph",,,,,,qb_pass_yds,Caleb Williams,
+2026-12-24 13:36 UTC,Thursday,2026,16,2026_16_HOU_PHI,HOU @ PHI,Thu Dec 24 08:15 PM ET,model,under,35.5,-106,0.0725,1.92,"55°F, wind 16 mph, rain, snow",,,,,,total,,
+2026-12-24 13:36 UTC,Thursday,2026,16,2026_16_HOU_PHI,HOU @ PHI,Thu Dec 24 08:15 PM ET,rule,under,35.5,-106,0.0725,1.0,"55°F, wind 16 mph, rain, snow",,,,,,total,,
+2026-12-24 13:36 UTC,Thursday,2026,16,2026_16_HOU_PHI,HOU @ PHI,Thu Dec 24 08:15 PM ET,qb_pass,under,174.5,-113,,1.0,"55°F, wind 16 mph, rain, snow",,,,,,qb_pass_yds,Tanner McKee,
+2026-12-24 13:36 UTC,Thursday,2026,16,2026_16_HOU_PHI,HOU @ PHI,Thu Dec 24 08:15 PM ET,qb_pass,under,216.5,-113,,1.0,"55°F, wind 16 mph, rain, snow",,,,,,qb_pass_yds,C.J. Stroud,
+2026-12-24 13:36 UTC,Thursday,2026,16,2026_16_GB_CHI,GB @ CHI,Fri Dec 25 01:00 PM ET,model,under,48.5,-115,0.0872,2.51,"36°F, wind 17 mph",,,,,,total,,
+2026-12-24 13:36 UTC,Thursday,2026,16,2026_16_GB_CHI,GB @ CHI,Fri Dec 25 01:00 PM ET,rule,under,48.5,-115,0.0872,1.0,"36°F, wind 17 mph",,,,,,total,,
+2026-12-24 13:36 UTC,Thursday,2026,16,2026_16_GB_CHI,GB @ CHI,Fri Dec 25 01:00 PM ET,qb_pass,under,233.5,-114,,1.0,"36°F, wind 17 mph",,,,,,qb_pass_yds,Caleb Williams,
+2026-12-24 13:36 UTC,Thursday,2026,16,2026_16_GB_CHI,GB @ CHI,Fri Dec 25 01:00 PM ET,qb_pass,under,266.5,-114,,1.0,"36°F, wind 17 mph",,,,,,qb_pass_yds,Jordan Love,
